@@ -1,0 +1,47 @@
+{
+  "doctype": "DocType",
+  "name": "SICV Payment Entry",
+  "module": "Sales Closing Voucher",
+  "istable": 1,
+  "fields": [
+    {
+      "fieldname": "payment_entry",
+      "label": "Payment Entry",
+      "fieldtype": "Link",
+      "options": "Payment Entry"
+    },
+    {
+      "fieldname": "posting_datetime",
+      "label": "Posting Datetime",
+      "fieldtype": "Datetime"
+    },
+    {
+      "fieldname": "mode_of_payment",
+      "label": "Mode of Payment",
+      "fieldtype": "Link",
+      "options": "Mode of Payment"
+    },
+    {
+      "fieldname": "party_type",
+      "label": "Party Type",
+      "fieldtype": "Link",
+      "options": "Party Type"
+    },
+    {
+      "fieldname": "party",
+      "label": "Party",
+      "fieldtype": "Dynamic Link",
+      "options": "party_type"
+    },
+    {
+      "fieldname": "paid_amount",
+      "label": "Paid Amount",
+      "fieldtype": "Currency"
+    },
+    {
+      "fieldname": "reference",
+      "label": "Reference",
+      "fieldtype": "Data"
+    }
+  ]
+}

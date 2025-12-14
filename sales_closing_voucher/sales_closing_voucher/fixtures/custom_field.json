@@ -1,0 +1,60 @@
+[
+  {
+    "doctype": "Custom Field",
+    "dt": "Sales Invoice",
+    "fieldname": "custom_closing_voucher",
+    "label": "Closing Voucher",
+    "fieldtype": "Link",
+    "options": "Sales Invoice Closing Voucher",
+    "insert_after": "status",
+    "read_only": 1,
+    "no_copy": 1
+  },
+  {
+    "doctype": "Custom Field",
+    "dt": "Sales Invoice",
+    "fieldname": "custom_closing_status",
+    "label": "Closing Status",
+    "fieldtype": "Select",
+    "options": "Open\nClosed",
+    "insert_after": "custom_closing_voucher",
+    "read_only": 1,
+    "no_copy": 1
+  },
+  {
+    "doctype": "Custom Field",
+    "dt": "Company",
+    "fieldname": "sicv_clearing_account",
+    "label": "SICV Clearing Account",
+    "fieldtype": "Link",
+    "options": "Account",
+    "insert_after": "default_payable_account",
+    "reqd": 0,
+    "read_only": 0,
+    "no_copy": 0,
+    "unique": 0,
+    "allow_on_submit": 0,
+    "in_list_view": 0,
+    "in_standard_filter": 0,
+    "module": "Sales Closing Voucher"
+  },
+  {
+    "doctype": "Custom Field",
+    "dt": "Warehouse",
+    "fieldname": "sicv_clearing_account",
+    "label": "SICV Clearing Account",
+    "fieldtype": "Link",
+    "options": "Account",
+    "insert_after": "warehouse_name"
+  },
+  {
+    "doctype": "Custom Field",
+    "dt": "Journal Entry Account",
+    "fieldname": "reference_type",
+    "name": "Journal Entry Account-reference_type",
+    "property": "options",
+    "property_type": "Data",
+    "value": "Sales Invoice\nPurchase Invoice\nJournal Entry\nSales Order\nPurchase Order\nExpense Claim\nAsset\nLoan\nPayroll Entry\nEmployee Advance\nExchange Rate Revaluation\nInvoice Discounting\nFees\nFull and Final Statement\nPayment Entry\nLoan Interest Accrual\nSales Invoice Closing Voucher",
+    "update_existing": 1
+  }
+]

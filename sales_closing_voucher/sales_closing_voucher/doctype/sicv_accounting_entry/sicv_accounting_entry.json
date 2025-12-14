@@ -1,0 +1,14 @@
+{
+ "doctype": "DocType",
+ "name": "SICV Accounting Entry",
+ "module": "Sales Closing Voucher",
+ "istable": 1,
+ "fields": [
+  {"fieldname": "account", "label": "Account", "fieldtype": "Link", "options": "Account"},
+  {"fieldname": "party_type", "label": "Party Type", "fieldtype": "Link", "options": "Party Type"},
+  {"fieldname": "party", "label": "Party", "fieldtype": "Dynamic Link", "options": "party_type"},
+  {"fieldname": "debit", "label": "Debit", "fieldtype": "Currency"},
+  {"fieldname": "credit", "label": "Credit", "fieldtype": "Currency"},
+  {"fieldname": "remarks", "label": "Remarks", "fieldtype": "Small Text"}
+ ]
+}

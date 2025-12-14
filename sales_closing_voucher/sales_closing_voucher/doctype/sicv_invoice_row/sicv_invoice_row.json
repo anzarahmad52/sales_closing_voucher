@@ -1,0 +1,17 @@
+{
+ "doctype": "DocType",
+ "name": "SICV Invoice Row",
+ "module": "Sales Closing Voucher",
+ "istable": 1,
+ "fields": [
+  {"fieldname": "sales_invoice", "label": "Sales Invoice", "fieldtype": "Link", "options": "Sales Invoice"},
+  {"fieldname": "customer", "label": "Customer", "fieldtype": "Link", "options": "Customer"},
+  {"fieldname": "posting_datetime", "label": "Posting Datetime", "fieldtype": "Datetime"},
+  {"fieldname": "grand_total", "label": "Grand Total", "fieldtype": "Currency"},
+  {"fieldname": "rounded_total", "label": "Rounded Total", "fieldtype": "Currency"},
+  {"fieldname": "outstanding_amount", "label": "Outstanding Amount", "fieldtype": "Currency"},
+  {"fieldname": "mode_of_payment", "label": "Mode of Payment", "fieldtype": "Data"},
+  {"fieldname": "is_return", "label": "Is Return", "fieldtype": "Check"},
+  {"fieldname": "owner", "label": "Owner (Salesman)", "fieldtype": "Data"}
+ ]
+}
